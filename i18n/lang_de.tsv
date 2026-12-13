@@ -19,7 +19,6 @@ Teljesítettem!	Geschafft!
 Az adataid csak ezen a telefonon vannak. Mentsd el őket egy fájlba (pl. Google Drive-ra), hogy ne vesszenek el.	Deine Daten liegen nur auf diesem Handy. Speichere sie in einer Datei (z. B. in Google Drive), damit sie nicht verloren gehen.
 Mentés most	Jetzt sichern
 tiszta	frei
-a kereten belül	im Limit
 a keret felett	über dem Limit
 📝 jegyzet	📝 Notiz
 📝 Jegyzet	📝 Notiz
@@ -212,7 +211,6 @@ Ide illeszd be az exportált adatokat…	Füge hier deine exportierten Daten ein
 Kevesebb	Weniger
 Több	Mehr
 Hogy ment a nap? Mi segített?	Wie lief der Tag? Was hat geholfen?
-Jegyzet	Notiz
 Valami hiba történt, de az adataid biztonságban vannak.	Etwas ist schiefgelaufen, aber deine Daten sind sicher.
 Unalom	Langeweile
 Stressz	Stress
@@ -758,7 +756,6 @@ Mikor esik a legjobban?	Wann genießt du es am meisten?
 Van valami, ami zavar benne? (nem kötelező)	Gibt es etwas, das dich daran stört? (optional)
 Írj legalább egy dolgot.	Schreib mindestens eine Sache auf.
 Mikor és miért?	Wann und warum?
-Kiváltó okok	Auslöser
 <p>A legtöbb ital nem véletlen: egy helyzet, egy érzés vagy egy társaság hívja elő. Ha tudod, mi indítja el, jobban érted a saját szokásodat.</p><p>Jelöld be, ami rád a leginkább jellemző.</p>	<p>Die meisten Male sind kein Zufall: Eine Situation, ein Gefühl oder bestimmte Gesellschaft bringt sie hervor. Wenn du weißt, was es auslöst, verstehst du deine Gewohnheit besser.</p><p>Kreuze an, was am besten zu dir passt.</p>
 A napod ritmusa	Dein Tagesrhythmus
 Minták	Muster
@@ -801,7 +798,6 @@ Cél: mérséklés 📉 Itt választhatod ki, mennyivel kevesebbet.	Ziel: reduzi
 vagy pontosan:	oder genau:
 ital / hét	Mal / Woche
 Cél: legfeljebb heti {0} ital.	Ziel: höchstens {0} Mal pro Woche.
-Időpontok	Uhrzeiten
 + Időpont	+ Uhrzeit
 Időpont	Uhrzeit
 Nincs rögzített időpont.	Keine Uhrzeiten erfasst.
@@ -1160,6 +1156,55 @@ Az utolsó alkalom óta: {0}	Seit dem letzten Mal: {0}
 Ha újra előfordul, az idővonal újraindul, de amit közben megtanultál, az megmarad.	Passiert es wieder, beginnt die Zeitleiste neu, aber was du gelernt hast, bleibt.
 Honnan tudjuk?	Woher wissen wir das?
 Átlagos tapasztalatok kutatásokból. Mindenkinél másképp alakul, és ez nem orvosi tanács.	Typische Ergebnisse aus der Forschung. Bei jedem verläuft es anders, und das ist kein ärztlicher Rat.
+SOS – azonnali segítség	SOS – sofortige Hilfe
+Az éved egy pillantásra	Dein Jahr auf einen Blick
+Mikor a legnehezebb?	Wann ist es am schwersten?
+Megjelenés	Darstellung
+Táblázat (CSV)	Tabelle (CSV)
+Újdonságok	Neuigkeiten
+Ez a lecke még zárva van.	Diese Lektion ist noch gesperrt.
+Funkciók	Funktionen
+Leckék	Lektionen
+Saját jegyzetek	Deine Notizen
+Gyors elérés	Schnellzugriff
+Nincs találat. Próbálj rövidebb szót.	Keine Treffer. Versuch ein kürzeres Wort.
+Az elmúlt évben: {0} tiszta nap, {1} nap, amikor előfordult.	Im letzten Jahr: {0} {p0|freier Tag|freie Tage}, {1} {p1|Tag|Tage}, an denen es vorkam.
+{0}: nincs beírva	{0}: nicht eingetragen
+{0}: tiszta nap 🌱	{0}: freier Tag 🌱
+Ha a +1 gombbal írod be, itt kirajzolódik, a hét melyik napján és melyik napszakban a legnehezebb.	Wenn du mit dem +1-Knopf einträgst, siehst du hier, an welchem Wochentag und zu welcher Tageszeit es am schwersten ist.
+Legtöbbször: {0}, {1}–{2} óra között. Tervezz erre az időre valami mást!	Am häufigsten: {0}, zwischen {1} und {2} Uhr. Plan für diese Zeit etwas anderes!
+Dátum	Datum
+Mennyiség	Menge
+Kiváltó okok	Auslöser
+Hangulat (1–5)	Stimmung (1–5)
+Időpontok	Uhrzeiten
+Jegyzet	Notiz
+Táblázat kész ✓	Tabelle fertig ✓
+Az exportálás nem sikerült.	Export hat nicht geklappt.
+Idővonal az utolsó alkalom óta, kutatásokra építve.	Eine Zeitleiste seit dem letzten Mal, auf Forschung gestützt.
+Az egész éved egyetlen képen, napról napra.	Dein ganzes Jahr in einem Bild, Tag für Tag.
+Megmutatja, melyik nap és napszak a legkockázatosabb.	Zeigt, welcher Tag und welche Tageszeit am riskantesten sind.
+Kereső	Suche
+Keress funkciót, leckét vagy a saját jegyzeteidben.	Finde eine Funktion oder Lektion oder durchsuche deine Notizen.
+Gesztusok	Gesten
+Húzd oldalra az ujjad a fülek közti váltáshoz. Az app ikonját hosszan nyomva: SOS, +1, tiszta nap.	Wische zur Seite, um den Tab zu wechseln. Halte das App-Symbol gedrückt für SOS, +1 und freien Tag.
+Sötét téma	Dunkles Design
+Válaszd ki a Beállításokban: automatikus, világos vagy sötét.	Wähle es in den Einstellungen: automatisch, hell oder dunkel.
+Az adataid táblázatként, például orvosnak vagy saját elemzéshez.	Deine Daten als Tabelle, zum Beispiel für die Ärztin oder eigene Auswertungen.
+Kipróbálom	Ausprobieren
+a kereten belül	im Rahmen
+a kereten felül	über dem Rahmen
+Koppints egy napra a részletekért.	Tippe auf einen Tag für Details.
+B-terv írása	Plan B schreiben
+A sötét téma este kíméli a szemed.	Das dunkle Design schont abends deine Augen.
+Automatikus	Automatisch
+Világos	Hell
+Sötét	Dunkel
+Excelben vagy Google Táblázatokban megnyitható, például orvosnak.	Lässt sich in Excel oder Google Tabellen öffnen, zum Beispiel für die Ärztin.
+Keress funkciót, leckét, jegyzetet…	Funktionen, Lektionen, Notizen suchen…
+Keresés	Suche
+Mi újság?	Was gibt’s Neues?
+Rendben	Okay
 6–12 óra	6–12 Stunden
 Aki rendszeresen sokat ivott, enyhe elvonási tüneteket érezhet: fejfájást, szorongást, alvászavart.	Wer regelmäßig viel getrunken hat, kann leichte Entzugserscheinungen spüren: Kopfschmerzen, Unruhe, schlechten Schlaf.
 1 nap	1 Tag
