@@ -1,0 +1,13 @@
+{
+  "appId": "app.tisztabbnapok.alkohol",
+  "appName": "Tisztább napok – Alkohol",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#3a1f4f"
+    },
+    "SystemBars": {
+      "insetsHandling": "css"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+Tisztább napok – Alkohol	Clearer Days – Alcohol	Heldere Dagen – Alcohol
+Bubi-ikra	Baby Pötty	Baby Pötty
+Blub-blub! (ez örömöt jelent)	Blub-blub! (that means joy)	Blub-blub! (dat betekent blij)
++1 ital	+1 drink	+1 drankje
+Ma eddig: {0} ital.	So far today: {0} drink(s).	Tot nu toe vandaag: {0} drankje(s).
+Ma eddig: {0} ital. Napi keret: {1}.	So far today: {0} drink(s). Daily limit: {1}.	Tot nu toe vandaag: {0} drankje(s). Daglimiet: {1}.
+Még nincs adat. A +1 ital gombbal beírt italok idejét itt látod majd.	No data yet. Drinks you log with the +1 button will show up here.	Nog geen gegevens. Drankjes die je met de +1-knop invult, verschijnen hier.
+Minden ital erősíti a szokást. Egy kihagyott ital is számít, csak a másik irányba.	Every drink strengthens the habit. Every drink you skip counts too, just in the other direction.	Elk drankje versterkt de gewoonte. Elk drankje dat je overslaat telt ook, alleen de andere kant op.
+Az elmúlt 7 napban {0} ital, kb. €{1}. Az elmúlt 30 napban {2} ital, kb. €{3}.	Last 7 days: {0} drinks, about €{1}. Last 30 days: {2} drinks, about €{3}.	Afgelopen 7 dagen: {0} drankjes, ongeveer €{1}. Afgelopen 30 dagen: {2} drankjes, ongeveer €{3}.
+ital / hét	drinks / week	drankjes / week
+Cél: legfeljebb heti {0} ital.	Goal: at most {0} drinks a week.	Doel: maximaal {0} drankjes per week.
+ital a hónapban	drinks this month	drankjes deze maand
+ital (7 nap)	drinks (7 days)	drankjes (7 dagen)
+Italok hetente, az elmúlt 8 hét. Szürke: kiindulás, korall szaggatott: a célod.	Drinks per week over the last 8 weeks. Grey: your starting point, dashed coral: your goal.	Drankjes per week, de afgelopen 8 weken. Grijs: je beginpunt, gestippeld koraal: je doel.
+Mikor írtad be az italokat a +1 gombbal.	When you logged drinks with the +1 button.	Wanneer je drankjes met de +1-knop hebt ingevuld.
+Hány italt ittál egy átlagos héten eddig?	How many drinks in an average week so far?	Hoeveel drankjes in een gemiddelde week tot nu toe?
+Mennyibe kerül egy ital kb.? (€)	Roughly how much does one drink cost? (€)	Hoeveel kost één drankje ongeveer? (€)
+Hány ital?	How many drinks?	Hoeveel drankjes?
+Hány italt iszol egy átlagos héten?	How many drinks do you have in an average week?	Hoeveel drankjes drink je in een gemiddelde week?
+Kb. mennyibe kerül egy ital? (€)	Roughly how much does one drink cost? (€)	Hoeveel kost één drankje ongeveer? (€)
+Egy ital = egy standard pohár: kb. 250 ml sör, 100 ml bor vagy 35 ml tömény.	One drink = one standard glass: about 250 ml beer, 100 ml wine or 35 ml spirits.	Eén drankje = één standaardglas: ongeveer 250 ml bier, 100 ml wijn of 35 ml sterke drank.
+Átlagos szünet az italok között: {0}	Average gap between drinks: {0}	Gemiddelde pauze tussen drankjes: {0}
+pl. a megszokott ital helyett egy pohár víz és pár perc séta	e.g. instead of the usual drink, a glass of water and a short walk	bijv. in plaats van het vaste drankje een glas water en een kort rondje lopen
+{0} ital	{0} drink(s)	{0} drankje(s)
+📉 Heti keret: {0} ital	📉 Weekly limit: {0} drinks	📉 Weeklimiet: {0} drankjes
+🍷 Ital	🍷 Drinks	🍷 Drankjes
+Kevesebb ital, mint múlt héten. Ez a jó irány, csak így tovább!	Fewer drinks than last week. That's the right direction, keep going!	Minder drankjes dan vorige week. Dat is de goede richting, ga zo door!
+Cél: heti 0 ital.	Goal: 0 drinks a week.	Doel: 0 drankjes per week.
+Cél: legfeljebb heti {0} ital (a kiindulás {1}%-a).	Goal: at most {0} drinks a week ({1}% of your starting point).	Doel: maximaal {0} drankjes per week ({1}% van je beginpunt).
+Még nincs adat. Ha beírsz egy italt, jelöld meg, mi váltotta ki.	No data yet. When you log a drink, mark what triggered it.	Nog geen gegevens. Vink bij het invullen aan wat de aanleiding was.
+Ittam	I drank	Ik heb gedronken
+Válaszd ki, alkoholmentes nap volt-e, vagy ittál.	Choose whether it was an alcohol-free day or you drank.	Kies of het een alcoholvrije dag was of dat je hebt gedronken.
+Alkoholmentes napokon átlagosan {0}, ivós napokon {1} a hangulatod (1–5 skálán).	Your mood averages {0} on alcohol-free days and {1} on drinking days (1–5 scale).	Je humeur is gemiddeld {0} op alcoholvrije dagen en {1} op drinkdagen (schaal 1–5).
+A legtöbbször {0}:00 és {1}:00 között iszol.	You drink most often between {0}:00 and {1}:00.	Je drinkt het vaakst tussen {0}:00 en {1}:00.
+Segítek abbahagyni, kevesebbet inni, vagy csak követni, mennyit iszol. Ítélkezés nélkül, és együtt nőünk.	I'll help you stop, drink less, or just keep track of how much you drink. No judgement, and we grow together.	Ik help je stoppen, minder drinken of gewoon bijhouden hoeveel je drinkt. Zonder oordeel, en we groeien samen.
+Nincs cél és nincs keret: csak követed, mennyit és mikor iszol. Bármikor válthatsz.	No goal and no limit: you just track how much and when you drink. You can switch any time.	Geen doel en geen limiet: je houdt alleen bij hoeveel en wanneer je drinkt. Je kunt altijd wisselen.
+kevesebbet iszom	drink less	minder drinken
+nem iszom	stop drinking	niet meer drinken
+Cél: heti 0 ital. ⚠️ Ha napi rendszerességgel sokat iszol, a hirtelen abbahagyás veszélyes lehet. Előtte beszélj orvossal.	Goal: 0 drinks a week. ⚠️ If you drink a lot every day, stopping suddenly can be dangerous. Talk to a doctor first.	Doel: 0 drankjes per week. ⚠️ Drink je dagelijks veel, dan kan plotseling stoppen gevaarlijk zijn. Overleg eerst met een arts.
+Munka után	After work	Na het werk
+munka után	after work	na het werk
+Hétvége	Weekend	Weekend
+hétvége	the weekend	het weekend
+Étkezés	Meals	Eten
+étkezés	a meal	een maaltijd
+pl. 10 perc séta vagy egy kedvenc hobbi	e.g. a 10-minute walk or a favourite hobby	bijv. 10 minuten wandelen of een favoriete hobby
+pl. alkoholmentes sör vagy egy finom üdítő	e.g. an alcohol-free beer or a nice soft drink	bijv. een alcoholvrij biertje of een lekker frisdrankje
+pl. előre eldöntöm, hány italt iszom	e.g. I decide in advance how many drinks I will have	bijv. ik bepaal van tevoren hoeveel drankjes ik neem
+pl. buborékos víz citrommal az étel mellé	e.g. sparkling water with lemon with the meal	bijv. bruiswater met citroen bij het eten
+Készíts egy finom alkoholmentes italt: buborékos víz, citrom, menta.	Make a nice alcohol-free drink: sparkling water, lemon, mint.	Maak een lekker alcoholvrij drankje: bruiswater, citroen, munt.
+⚠️ Fontos:	⚠️ Important:	⚠️ Belangrijk:
+ha napi rendszerességgel sokat iszol, ne hagyd abba egyik napról a másikra, orvosi segítség nélkül. Az alkoholelvonás veszélyes lehet.	if you drink a lot every day, don’t stop overnight without medical help. Alcohol withdrawal can be dangerous.	drink je dagelijks veel, stop dan niet van de ene op de andere dag zonder medische hulp. Alcoholontwenning kan gevaarlijk zijn.
+Háziorvos (huisarts):	GP (huisarts):	Huisarts:
+segít biztonságosan csökkenteni vagy abbahagyni, és ha kell, gyógyszert vagy szakellátást javasol.	helps you cut down or stop safely, and can suggest medication or specialist care if needed.	helpt je veilig minderen of stoppen, en kan zo nodig medicatie of gespecialiseerde zorg voorstellen.
+Alcohol Infolijn (Trimbos):	Alcohol Infolijn (Trimbos, NL):	Alcohol Infolijn (Trimbos):
+0900-1995, alcoholinfo.nl	0900-1995, alcoholinfo.nl	0900-1995, alcoholinfo.nl
+Lelki Elsősegély (Magyarország):	Emotional support line (Hungary):	Hulplijn (Hongarije):
+116-123, ingyenes, éjjel-nappal	116-123, free, 24/7 (in Hungarian)	116-123, gratis, dag en nacht (in het Hongaars)
+Enyhébb tünetek jöhetnek: remegés, izzadás, szorongás, rossz alvás. Zavartság, hallucináció vagy görcs esetén azonnal hívd a 112-t!	Milder symptoms may come: shaking, sweating, anxiety, poor sleep. With confusion, hallucinations or a seizure, call 112 immediately!	Er kunnen mildere klachten komen: trillen, zweten, angst, slecht slapen. Bel bij verwardheid, hallucinaties of een aanval direct 112!
+1–3. nap	Days 1–3	Dag 1–3
+4–7. nap	Days 4–7	Dag 4–7
+A testi tünetek többnyire enyhülnek. Az alvás még nyugtalan lehet: mozgás, rendszeres étkezés és sok víz segít.	Physical symptoms mostly ease. Sleep can still be restless: exercise, regular meals and plenty of water help.	Lichamelijke klachten nemen meestal af. Slapen kan nog onrustig zijn: bewegen, regelmatig eten en veel water helpen.
+Javul az alvás, több az energia. A sóvárgás hétvégén és társaságban még erős lehet.	Sleep improves, there’s more energy. Cravings can still be strong at weekends and in company.	Je slaapt beter en hebt meer energie. Trek kan in het weekend en in gezelschap nog sterk zijn.
+Tisztább fej, jobb hangulat, sok spórolt pénz. A régi szokáshelyzetek maradnak a fő kihívás.	A clearer head, better mood, lots of money saved. Old habit situations remain the main challenge.	Een helderder hoofd, een beter humeur, veel geld bespaard. Oude gewoontemomenten blijven de grootste uitdaging.
+Ez önsegítő alkalmazás, nem orvosi eszköz. Az alkoholelvonás veszélyes lehet: ha rosszul vagy, fordulj orvoshoz. Vészhelyzetben hívd a 112-t.	This is a self-help app, not a medical device. Alcohol withdrawal can be dangerous: if you feel unwell, see a doctor. In an emergency, call 112.	Dit is een zelfhulpapp, geen medisch hulpmiddel. Alcoholontwenning kan gevaarlijk zijn: voel je je niet goed, ga dan naar een arts. Bel in een noodgeval 112.
+Az alkoholfogyasztás csökkentésében jó bizonyítékok vannak a motivációs megközelítésre, a kognitív viselkedésterápiára (CBT) és az italnaplóra. Orvosi segítséggel gyógyszerek is támogathatnak. A program ezekből és a visszaesés-megelőzés eszközeiből épül fel.	For cutting down on alcohol, there is good evidence for motivational approaches, cognitive behavioural therapy (CBT) and keeping a drinking diary. With a doctor’s help, medication can also support you. The program is built from these and from relapse-prevention tools.	Voor minder drinken is er goed bewijs voor een motiverende aanpak, cognitieve gedragstherapie (CGT) en een drinkdagboek. Met hulp van een arts kunnen ook medicijnen helpen. Het programma is hierop en op terugvalpreventie gebaseerd.
+Mit ad most nekem az alkohol?	What does alcohol give me right now?	Wat geeft alcohol me nu?
+Mit nyernék, ha kevesebbet innék?	What would I gain if I drank less?	Wat zou ik winnen als ik minder dronk?
+Tényleg megérdemelsz valamit: pihenést, egy jó vacsorát, egy filmet. Az alkohol csak elhalasztja a fáradtságot, és rontja az alvást.	You really do deserve something: rest, a good dinner, a film. Alcohol only postpones the tiredness and makes your sleep worse.	Je verdient echt iets: rust, een lekker diner, een film. Alcohol stelt de moeheid alleen uit en maakt je slaap slechter.
+Az alkohol elálmosít, de rontja az alvás minőségét. Pár hét alatt mélyebb lesz az alvásod.	Alcohol makes you drowsy but worsens sleep quality. Within a few weeks your sleep gets deeper.	Alcohol maakt je slaperig, maar maakt je slaap slechter. Binnen een paar weken slaap je dieper.
+Az otthoni alkoholt elajándékoztam, vagy nehezen elérhető helyre tettem	I gave away the alcohol at home or put it somewhere hard to reach	Ik heb de alcohol in huis weggegeven of ergens moeilijk bereikbaar gezet
+Vettem itthonra alkoholmentes italokat	I bought alcohol-free drinks for home	Ik heb alcoholvrije drankjes in huis gehaald
+A kedvenc poharaimat elpakoltam	I put away my favourite glasses	Ik heb mijn favoriete glazen opgeborgen
+Átrendeztem azt a helyet, ahol inni szoktam	I rearranged the place where I usually drink	Ik heb de plek waar ik meestal drink anders ingericht
+Ha veszek, csak kis kiszerelést veszek	If I buy, I only buy small sizes	Als ik koop, koop ik alleen kleine verpakkingen
+Elvonás és biztonság	Withdrawal and safety	Ontwenning en veiligheid
+<p><b>Fontos:</b> ha hosszabb ideje naponta sokat iszol, a hirtelen abbahagyás veszélyes lehet. A tünetek általában 6–24 órával az utolsó ital után kezdődnek, és 1–3 nap körül a legerősebbek. Ilyenkor ne egyedül csináld: a háziorvos segít biztonságosan csökkenteni.</p><p>Azonnal hívd a 112-t, ha zavartság, hallucináció, görcsroham vagy erős remegés jelentkezik.</p><p>Ha kevesebbet vagy ritkábban iszol, többnyire csak enyhébb tünetek jönnek: nyugtalanság, rossz alvás, ingerlékenység. Ezek pár nap alatt elmúlnak. Az orvos gyógyszerrel is segíthet a sóvárgás csökkentésében.</p><p>Melyiket vállalod?</p>	<p><b>Important:</b> if you have been drinking a lot every day for a while, stopping suddenly can be dangerous. Symptoms usually start 6–24 hours after the last drink and peak around days 1–3. Don’t do this alone: your GP can help you cut down safely.</p><p>Call 112 immediately if you get confusion, hallucinations, a seizure or severe shaking.</p><p>If you drink less or less often, usually only milder symptoms come: restlessness, poor sleep, irritability. These pass within a few days. A doctor can also help with medication to reduce cravings.</p><p>Which will you commit to?</p>	<p><b>Belangrijk:</b> drink je al een tijd dagelijks veel, dan kan plotseling stoppen gevaarlijk zijn. Klachten beginnen meestal 6–24 uur na het laatste drankje en zijn rond dag 1–3 het sterkst. Doe dit niet alleen: je huisarts helpt je veilig minderen.</p><p>Bel direct 112 bij verwardheid, hallucinaties, een aanval of hevig trillen.</p><p>Drink je minder of minder vaak, dan komen meestal alleen mildere klachten: onrust, slecht slapen, prikkelbaarheid. Die gaan binnen een paar dagen over. Een arts kan ook met medicijnen helpen om de trek te verminderen.</p><p>Welke neem je op je?</p>
+Megbeszélem a háziorvossal, hogyan csökkentsek biztonságosan	I’ll talk to my GP about how to cut down safely	Ik bespreek met mijn huisarts hoe ik veilig kan minderen
+Kéznél tartok alkoholmentes italokat	I’ll keep alcohol-free drinks at hand	Ik houd alcoholvrije drankjes bij de hand
+Minden ital után iszom egy pohár vizet	After every drink I’ll have a glass of water	Na elk drankje drink ik een glas water
+Nem iszom üres gyomorra	I won’t drink on an empty stomach	Ik drink niet op een lege maag
+Tartok alkoholmentes napokat a héten	I’ll keep alcohol-free days in the week	Ik houd alcoholvrije dagen in de week
+Szia! Elkezdtem kevesebbet inni. Nem kell semmit csinálnod, csak jó lenne, ha tudnád, és néha rákérdeznél, hogy megy. Köszi! 💚	Hi! I've started drinking less. You don't need to do anything, it would just be nice if you knew and asked me how it's going now and then. Thanks! 💚	Hoi! Ik ben begonnen met minder drinken. Je hoeft niks te doen, maar het zou fijn zijn als je het wist en af en toe vroeg hoe het gaat. Bedankt! 💚
+pl. egy jó könyv vagy játék	e.g. a good book or a game	bijv. een goed boek of een spel
+pl. egy hétvégi wellness	e.g. a spa weekend	bijv. een wellnessweekend
+<p>Az ivás gyakran egy egész estét tölt ki. Ha kiveszed, űr marad, és ezt érdemes előre megtölteni olyasmivel, ami örömet ad. Mi lenne a te három új esti programod?</p>	<p>Drinking often fills a whole evening. Take it out and a gap remains, so it’s worth filling it in advance with something that brings you joy. What would your three new evening activities be?</p>	<p>Drinken vult vaak een hele avond. Haal je het weg, dan blijft er een gat over, dus vul dat vooraf met iets waar je blij van wordt. Wat worden jouw drie nieuwe avondactiviteiten?</p>
+pl. egy új hobbi vagy egy jó könyv	e.g. a new hobby or a good book	bijv. een nieuwe hobby of een goed boek
+<p>Ez a program nem akar rábeszélni semmire. Az a célja, hogy jobban megismerd a saját szokásaidat. Ami ezután jön, az a te döntésed.</p><p>Kezdjük azzal, ami jó benne. Őszintén: mit szeretsz az ivásban?</p>	<p>This program isn't trying to talk you into anything. Its goal is to help you get to know your own habits better. What comes next is your decision.</p><p>Let's start with what's good about it. Honestly: what do you like about drinking?</p>	<p>Dit programma wil je nergens toe overhalen. Het doel is dat je je eigen gewoontes beter leert kennen. Wat daarna komt, is jouw keuze.</p><p>Laten we beginnen met wat er goed aan is. Eerlijk: wat vind je fijn aan drinken?</p>
+<p>A legtöbb ital nem véletlen: egy helyzet, egy érzés vagy egy társaság hívja elő. Ha tudod, mi indítja el, jobban érted a saját szokásodat.</p><p>Jelöld be, ami rád a leginkább jellemző.</p>	<p>Most drinks aren't random: a situation, a feeling or certain company brings them on. If you know what sets it off, you understand your own habit better.</p><p>Tick what fits you best.</p>	<p>De meeste drankjes zijn geen toeval: een situatie, een gevoel of bepaald gezelschap roept ze op. Als je weet wat het aanzet, begrijp je je eigen gewoonte beter.</p><p>Vink aan wat het meest bij je past.</p>
+<p>Ha a +1 gombbal írod be az italokat, az alkalmazás azt is megjegyzi, mikor volt. Nézd meg, milyen ritmus rajzolódik ki.</p>	<p>When you log drinks with the +1 button, the app also remembers when it was. See what rhythm appears.</p>	<p>Als je drankjes invult met de +1-knop, onthoudt de app ook wanneer het was. Kijk welk ritme er ontstaat.</p>
+Biztonságosabb ivás	Safer drinking	Veiliger drinken
+<p>Az egészségügyi ajánlás az, hogy ne igyál alkoholt, vagy legfeljebb napi egy pohárral. Ha iszol, akkor is sokat számít, hogyan.</p><p>Jelöld be, amit már csinálsz, vagy amit kipróbálnál.</p>	<p>The health advice is not to drink alcohol, or at most one glass a day. If you do drink, how you drink still matters a lot.</p><p>Tick what you already do or would like to try.</p>	<p>Het gezondheidsadvies is: drink geen alcohol, of in ieder geval niet meer dan één glas per dag. Als je drinkt, maakt het nog steeds veel uit hoe.</p><p>Vink aan wat je al doet of zou willen proberen.</p>
+Iszom előtt eszem	I eat before I drink	Ik eet voordat ik drink
+Minden ital után iszom egy pohár vizet	After every drink I have a glass of water	Na elk drankje drink ik een glas water
+Lassan iszom: legfeljebb kb. egy italt óránként	I drink slowly: at most about one drink per hour	Ik drink langzaam: hooguit ongeveer één drankje per uur
+Alkoholmentes sört vagy bort is választok	I also choose alcohol-free beer or wine	Ik kies ook alcoholvrij bier of wijn
+Tartok alkoholmentes napokat a héten	I keep alcohol-free days in the week	Ik houd alcoholvrije dagen in de week
+Ha iszom, nem vezetek	If I drink, I don’t drive	Als ik drink, rijd ik niet
+Nem keverem gyógyszerrel vagy más szerrel	I don’t mix it with medication or other substances	Ik combineer het niet met medicijnen of andere middelen
+<p>Ha a Ma fülön beírod a hangulatodat, kiderül, hogyan érzed magad az ivós és az alkoholmentes napokon. Nincs jó vagy rossz válasz, csak a te tapasztalatod számít.</p>	<p>If you log your mood on the Today tab, you'll see how you feel on drinking and alcohol-free days. There's no right or wrong answer, only your experience counts.</p>	<p>Als je op het tabblad Vandaag je humeur invult, zie je hoe je je voelt op drinkdagen en alcoholvrije dagen. Er is geen goed of fout antwoord, alleen jouw ervaring telt.</p>
+Átlagos hangulat ivós napokon: {0}/5, alkoholmentes napokon: {1}/5.	Average mood on drinking days: {0}/5, on alcohol-free days: {1}/5.	Gemiddeld humeur op drinkdagen: {0}/5, op alcoholvrije dagen: {1}/5.
+Vízgyűjtő	Water Catcher	Watervanger
+💧 Vízgyűjtő	💧 Water Catcher	💧 Watervanger
+Koppints a vízcseppekre, mielőtt leérnek!	Tap the water drops before they reach the bottom!	Tik op de waterdruppels voordat ze beneden zijn!
+A 🍺-re ne koppints. 3 életed van.	Don't tap the 🍺. You have 3 lives.	Tik niet op het 🍺. Je hebt 3 levens.
+Vízgyűjtő játék	Water Catcher game	Watervanger-spel
+Ússz át az oszlopok közötti réseken!	Swim through the gaps between the pillars!	Zwem door de openingen tussen de pilaren!
+🐟 Úszás	🐟 Swimming	🐟 Zwemmen
+Úszás	Swimming	Zwemmen
+Koppints, hogy Pötty felfelé ússzon.	Tap to make Pötty swim up.	Tik om Pötty omhoog te laten zwemmen.
+Úszás játék	Swimming game	Zwemspel
+Egy ital = egy standard pohár: kb. 250 ml sör, 100 ml bor vagy 35 ml tömény.	One drink = one standard glass: about 250 ml beer, 100 ml wine or 35 ml spirits.	Eén drankje = één standaardglas: ongeveer 250 ml bier, 100 ml wijn of 35 ml sterke drank.
+Tisztítás	Clean tank	Aquarium schoonmaken
+Tisztítást kér	Wants a clean tank	Wil een schone bak
