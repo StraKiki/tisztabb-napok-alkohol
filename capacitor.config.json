@@ -1,6 +1,6 @@
 {
   "appId": "app.tisztabbnapok.alkohol",
-  "appName": "Tisztább napok – Alkohol",
+  "appName": "Clearer Days – Alcohol",
   "webDir": "www",
   "plugins": {
     "LocalNotifications": {
