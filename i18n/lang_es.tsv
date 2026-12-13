@@ -26,7 +26,6 @@ a keret felett	por encima del límite
 Koppints egy napra a beíráshoz vagy javításhoz.	Toca un día para registrarlo o editarlo.
 tiszta nap a hónapban	días limpios este mes
 ital a hónapban	veces este mes
-beírt nap	días registrados
 Hullámlovaglás	Surfear el impulso
 A sóvárgás hullámként jön, és általában 10–20 perc alatt elmúlik.	Las ganas llegan como una ola y suelen pasar en 10–20 minutos.
 Most mennyire erős?	¿Qué fuerza tienen ahora mismo?
@@ -198,7 +197,6 @@ Add meg a PIN-kódodat	Introduce tu PIN
 Elfelejtettem	Lo he olvidado
 Beállítások	Ajustes
 Pötty. Koppints rá!	Pötty. ¡Tócalo!
-Előző hónap	Mes anterior
 Következő hónap	Mes siguiente
 Sóvárgás erőssége 1-től 10-ig	Fuerza de las ganas del 1 al 10
 Gyűjtő játék	Juego de atrapar
@@ -1113,3 +1111,64 @@ A lényeid 3D nyomtatott figuraként is megrendelhetők. A mérföldkő-lények 
 Megnézem	Ver
 Mérföldkő-kiadás	Edición de hito
 A kódod:	Tu código:
+Még {0}	Faltan {0}
+Visszatekintő	Resumen
+Animált összefoglaló a hónapodról vagy az egész utadról. Képként meg is oszthatod, ha szeretnéd.	Un resumen animado de tu mes o de todo tu camino. Si quieres, puedes compartirlo como imagen.
+Animált összefoglaló a hónapodról, képként meg is oszthatod.	Un resumen animado de tu mes que puedes compartir como imagen.
+Ez a hónap	Este mes
+Előző hónap	Mes anterior
+Az egész utam	Todo mi camino
+{0} – visszatekintő	{0} en resumen
+Az eddigi utad	Tu camino hasta ahora
+{0} napot naplóztál. Nézzük, mi történt!	Registraste {0} {p0|día|días}. ¡Veamos qué pasó!
+Koppints a jobb oldalra a továbblépéshez, tartsd lenyomva a megállításhoz.	Toca a la derecha para avanzar y mantén pulsado para pausar.
+tiszta nap	días limpios
+A leghosszabb sorozatod: {0} nap	Tu racha más larga: {0} {p0|día|días}
+kevesebb, mint az induláskor	menos que al empezar
+Heti átlag: {0}, induláskor: {1}	Media semanal: {0}; al empezar: {1}
+heti átlag	media semanal
+Az őszinte napló már önmagában fejlődés.	Registrar con sinceridad ya es un avance.
+legyőzött sóvárgás-hullám	olas de ganas superadas
+Minden legyőzött hullám erősebbé tesz.	Cada ola que superas te hace más fuerte.
+maradt a zsebedben	se quedaron en tu bolsillo
+Ez a célod {0}%-a: {1}	Es el {0} % de tu meta: {1}
+Ez a célod {0}%-a.	Es el {0} % de tu meta.
+Mintázatok	Patrones
+A legnehezebb nap: {0}	El día más difícil: {0}
+Leggyakoribb kiváltó ok: {0}	Desencadenante más común: {0}
+Erre érdemes B-tervet írni a Sóvárgás fülön.	Vale la pena preparar un plan B en la pestaña Ganas.
+{0}: {1}. szint	{0}: nivel {1}
+{0} lecke	{0} {p0|lección|lecciones}
+{0} küldetés	{0} {p0|misión|misiones}
+Ennyit fejlődtetek együtt.	Esto es lo que habéis crecido juntos.
+Nem kell tökéletesnek lenned.	La perfección no hace falta.
+Ami számít: itt vagy, és figyelsz magadra. Ez a te utad.	Lo que importa: estás aquí y te cuidas. Este es tu camino.
+Megosztom képként	Compartir como imagen
+A kép csak ezeket a számokat mutatja. Te döntöd el, kinek küldöd.	La imagen solo muestra estas cifras. Tú decides a quién se la envías.
+Bezárás	Cerrar
+Ehhez még kevés a beírt nap.	Aún hay pocos días registrados para esto.
+A megosztás nem sikerült.	No se pudo compartir.
+Elkészült a visszatekintőd: {0}	Tu resumen está listo: {0}
+leghosszabb sorozat (nap)	racha más larga (días)
+legyőzött hullám	olas superadas
+lecke kész	lecciones hechas
+küldetés kész	misiones cumplidas
+beírt nap	días registrados
+Új mérföldkő a testedben	Nuevo hito en tu cuerpo
+Mi változik a testedben?	¿Qué cambia en tu cuerpo?
+Az utolsó alkalom óta: {0}	Desde la última vez: {0}
+Ha újra előfordul, az idővonal újraindul, de amit közben megtanultál, az megmarad.	Si vuelve a pasar, la línea de tiempo se reinicia, pero lo que has aprendido se queda contigo.
+Honnan tudjuk?	¿Cómo lo sabemos?
+Átlagos tapasztalatok kutatásokból. Mindenkinél másképp alakul, és ez nem orvosi tanács.	Resultados habituales de la investigación. Cada persona es distinta y esto no es consejo médico.
+6–12 óra	6–12 horas
+Aki rendszeresen sokat ivott, enyhe elvonási tüneteket érezhet: fejfájást, szorongást, alvászavart.	Quien bebía mucho y a menudo puede notar una abstinencia leve: dolor de cabeza, ansiedad, mal sueño.
+1 nap	1 día
+A tested kevésbé van kiszáradva.	Tu cuerpo está menos deshidratado.
+1–3 nap	1–3 días
+Az enyhe vagy közepes elvonási tünetek általában ekkor a legerősebbek, utána enyhülni kezdenek.	La abstinencia leve o moderada suele alcanzar ahora su punto máximo y luego empieza a remitir.
+1 hét	1 semana
+A legtöbb tünet elmúlik. Jobb minőségű alvás után energikusabbak lehetnek a reggeleid.	La mayoría de los síntomas ha pasado. Con un sueño de más calidad, puede que tengas más energía por la mañana.
+1 hónap	1 mes
+Egy vizsgálatban a mérsékelten vagy sokat ivóknál egy hónap szünet után javult az inzulinérzékenység, a vérnyomás és a testsúly.	En un estudio, quienes bebían de forma moderada o intensa mejoraron la sensibilidad a la insulina, la presión arterial y el peso tras un mes sin alcohol.
+Cleveland Clinic; Lee és Van De Ven (The Conversation, 2025); Mehta és mtsai. (2018, BMJ Open).	Cleveland Clinic; Lee & Van De Ven (The Conversation, 2025); Mehta et al. (2018, BMJ Open).
+⚠️ Ha rendszeresen sokat ittál: remegés, erős izzadás, zavartság vagy hallucináció esetén azonnal kérj orvosi segítséget. Hirtelen abbahagyni ilyenkor veszélyes lehet.	⚠️ Si has bebido mucho y con regularidad: busca ayuda médica enseguida si tienes temblores, sudor intenso, confusión o alucinaciones. Dejarlo de golpe puede ser peligroso en ese caso.
