@@ -430,8 +430,8 @@ most	jetzt
 −{0} h	−{0} W
 Még nincs adat. A +1 ital gombbal beírt alkalmak idejét itt látod majd.	Noch keine Daten. Was du mit der +1-Taste einträgst, erscheint hier.
 Ha a Sóvárgás fülön lemérsz egy hullámot, itt látod majd, mennyit csillapodik.	Miss im Tab „Verlangen“ eine Welle, dann siehst du hier, wie stark sie abklingt.
-{0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	Du hast {1} von {0} Wellen überstanden. Im Schnitt sanken sie von {2} auf {3}.
-{0} hullámot mértél eddig. Legközelebb próbáld végig a 10 percet!	Du hast bisher {0} Wellen gemessen. Versuch beim nächsten Mal, die vollen 10 Minuten durchzuhalten!
+{0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	Du hast {1} von {0} {p0|Welle|Wellen} überstanden. Im Schnitt sanken sie von {2} auf {3}.
+{0} hullámot mértél eddig. Legközelebb próbáld végig a 10 percet!	Du hast bisher {0} {p0|Welle|Wellen} gemessen. Versuch beim nächsten Mal, die vollen 10 Minuten durchzuhalten!
 Kezdetben	Am Anfang
 A végén	Am Ende
 Alkoholmentes napokon átlagosan {0}, ivós napokon {1} a hangulatod (1–5 skálán).	Deine Stimmung liegt an freien Tagen im Schnitt bei {0} und an Konsumtagen bei {1} (Skala 1–5).
@@ -447,7 +447,7 @@ Eddig kb. €{0} maradt a zsebedben. Adj meg egy célt, és figyeld, ahogy telik
 €{0} / €{1}. Megvan! Jutalmazd meg magad. 🎉	{0} € / {1} €. Geschafft! Gönn es dir. 🎉
 Spórolási cél elmentve 💶	Sparziel gespeichert 💶
 Pötty új színt kapott! ✨	Pötty hat eine neue Farbe! ✨
-{0} bontatlan doboz	{0} ungeöffnete Box(en)
+{0} bontatlan doboz	{0} {p0|ungeöffnete Box|ungeöffnete Boxen}
 A dobozban: {0} {1}! Pötty már viseli is.	In der Box: {0} {1}! Pötty trägt es schon.
 Minden kiegészítőd megvan! Pötty nagyon büszke rád. 🎉	Du hast alle Accessoires gesammelt! Pötty ist richtig stolz auf dich. 🎉
 Doboz kibontva! 🎁	Box geöffnet! 🎁
@@ -657,7 +657,7 @@ A leggyakoribb kiváltó ok a héten: {0}. A B-terved rá: {1}	Häufigster Ausl�
 A leggyakoribb kiváltó ok a héten: {0}. Írj rá egy ha–akkor tervet a Sóvárgás fülön!	Häufigster Auslöser diese Woche: {0}. Schreib im Tab „Verlangen“ einen Wenn-dann-Plan dafür!
 Jövő heti tipp: folytasd a programot, a következő lecke: {0}.	Tipp für nächste Woche: Mach mit dem Programm weiter, die nächste Lektion ist: {0}.
 Jövő heti tipp: nézd át az eszköztáradat a Program fülön.	Tipp für nächste Woche: Schau dir deinen Werkzeugkasten im Tab „Programm“ an.
-A widgetről beírva: {0} bejegyzés ✓	Über das Widget eingetragen: {0} Eintrag/Einträge ✓
+A widgetről beírva: {0} bejegyzés ✓	Über das Widget eingetragen: {0} {p0|Eintrag|Einträge} ✓
 3 tiszta nap	3 freie Tage
 3 legyőzött hullám	3 überstandene Wellen
 3 program-lecke	3 Programmlektionen
@@ -730,7 +730,7 @@ Gondos gazdi	Fürsorglicher Besitzer
 Játékos	Spieler
 10 lejátszott játék	10 Spiele gespielt
 Még nincs adat. Ha beírsz egy italt, jelöld meg, mi váltotta ki.	Noch keine Daten. Markiere beim Eintragen, was der Auslöser war.
-Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Bisher hast du {0} Wellen überstanden, und {1} Mal hat es nicht geklappt.
+Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Bisher hast du {0} {p0|Welle|Wellen} überstanden, und {1} Mal hat es nicht geklappt.
 Állítsd be az erősséget, és indítsd az órát.	Stell die Stärke ein und starte den Timer.
 Nyelv	Sprache
 Mit mutatnak az adataid?	Was zeigen deine Daten?
@@ -934,8 +934,8 @@ eddig:	bis:
 Tisztább napok – Alkohol	Klarere Tage – Alkohol
 Blub-blub! (ez örömöt jelent)	Blubb-blubb! (das heißt Freude)
 +1 ital	+1 Getränk
-Ma eddig: {0} ital.	Heute bisher: {0} Getränk(e).
-Ma eddig: {0} ital. Napi keret: {1}.	Heute bisher: {0} Getränk(e). Tageslimit: {1}.
+Ma eddig: {0} ital.	Heute bisher: {0} {p0|Getränk|Getränke}.
+Ma eddig: {0} ital. Napi keret: {1}.	Heute bisher: {0} {p0|Getränk|Getränke}. Tageslimit: {1}.
 Még nincs adat. A +1 ital gombbal beírt italok idejét itt látod majd.	Noch keine Daten. Getränke, die du mit der +1-Taste einträgst, erscheinen hier.
 Minden ital erősíti a szokást. Egy kihagyott ital is számít, csak a másik irányba.	Jedes Getränk stärkt die Gewohnheit. Jedes ausgelassene Getränk zählt auch – nur in die andere Richtung.
 Az elmúlt 7 napban {0} ital, kb. €{1}. Az elmúlt 30 napban {2} ital, kb. €{3}.	Letzte 7 Tage: {0} Getränke, etwa {1} €. Letzte 30 Tage: {2} Getränke, etwa {3} €.
@@ -953,7 +953,7 @@ Kb. mennyibe kerül egy ital? (€)	Was kostet ein Getränk ungefähr? (€)
 Egy ital = egy standard pohár: kb. 250 ml sör, 100 ml bor vagy 35 ml tömény.	Ein Getränk = ein Standardglas: etwa 250 ml Bier, 100 ml Wein oder 35 ml Spirituosen.
 Átlagos szünet az italok között: {0}	Durchschnittlicher Abstand zwischen den Getränken: {0}
 pl. a megszokott ital helyett egy pohár víz és pár perc séta	z. B. statt des üblichen Getränks ein Glas Wasser und ein kurzer Spaziergang
-{0} ital	{0} Getränk(e)
+{0} ital	{0} {p0|Getränk|Getränke}
 📉 Heti keret: {0} ital	📉 Wochenlimit: {0} Getränke
 🍷 Ital	🍷 Getränke
 Kevesebb ital, mint múlt héten. Ez a jó irány, csak így tovább!	Weniger Getränke als letzte Woche. Die Richtung stimmt, weiter so!

@@ -2,8 +2,8 @@ Tisztább napok – Alkohol	Clearer Days – Alcohol	Heldere Dagen – Alcohol
 Bubi-ikra	Baby Pötty	Baby Pötty
 Blub-blub! (ez örömöt jelent)	Blub-blub! (that means joy)	Blub-blub! (dat betekent blij)
 +1 ital	+1 drink	+1 drankje
-Ma eddig: {0} ital.	So far today: {0} drink(s).	Tot nu toe vandaag: {0} drankje(s).
-Ma eddig: {0} ital. Napi keret: {1}.	So far today: {0} drink(s). Daily limit: {1}.	Tot nu toe vandaag: {0} drankje(s). Daglimiet: {1}.
+Ma eddig: {0} ital.	So far today: {0} {p0|drink|drinks}.	Tot nu toe vandaag: {0} {p0|drankje|drankjes}.
+Ma eddig: {0} ital. Napi keret: {1}.	So far today: {0} {p0|drink|drinks}. Daily limit: {1}.	Tot nu toe vandaag: {0} {p0|drankje|drankjes}. Daglimiet: {1}.
 Még nincs adat. A +1 ital gombbal beírt italok idejét itt látod majd.	No data yet. Drinks you log with the +1 button will show up here.	Nog geen gegevens. Drankjes die je met de +1-knop invult, verschijnen hier.
 Minden ital erősíti a szokást. Egy kihagyott ital is számít, csak a másik irányba.	Every drink strengthens the habit. Every drink you skip counts too, just in the other direction.	Elk drankje versterkt de gewoonte. Elk drankje dat je overslaat telt ook, alleen de andere kant op.
 Az elmúlt 7 napban {0} ital, kb. €{1}. Az elmúlt 30 napban {2} ital, kb. €{3}.	Last 7 days: {0} drinks, about €{1}. Last 30 days: {2} drinks, about €{3}.	Afgelopen 7 dagen: {0} drankjes, ongeveer €{1}. Afgelopen 30 dagen: {2} drankjes, ongeveer €{3}.
@@ -21,7 +21,7 @@ Kb. mennyibe kerül egy ital? (€)	Roughly how much does one drink cost? (€)	
 Egy ital = egy standard pohár: kb. 250 ml sör, 100 ml bor vagy 35 ml tömény.	One drink = one standard glass: about 250 ml beer, 100 ml wine or 35 ml spirits.	Eén drankje = één standaardglas: ongeveer 250 ml bier, 100 ml wijn of 35 ml sterke drank.
 Átlagos szünet az italok között: {0}	Average gap between drinks: {0}	Gemiddelde pauze tussen drankjes: {0}
 pl. a megszokott ital helyett egy pohár víz és pár perc séta	e.g. instead of the usual drink, a glass of water and a short walk	bijv. in plaats van het vaste drankje een glas water en een kort rondje lopen
-{0} ital	{0} drink(s)	{0} drankje(s)
+{0} ital	{0} {p0|drink|drinks}	{0} {p0|drankje|drankjes}
 📉 Heti keret: {0} ital	📉 Weekly limit: {0} drinks	📉 Weeklimiet: {0} drankjes
 🍷 Ital	🍷 Drinks	🍷 Drankjes
 Kevesebb ital, mint múlt héten. Ez a jó irány, csak így tovább!	Fewer drinks than last week. That's the right direction, keep going!	Minder drankjes dan vorige week. Dat is de goede richting, ga zo door!

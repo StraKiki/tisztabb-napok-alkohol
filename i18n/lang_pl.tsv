@@ -370,8 +370,8 @@ Szia! Így fognak kinézni az emlékeztetők.	Cześć! Tak będą wyglądać Two
 Adatok és minták	Dane i schematy
 Ma még nincs bejegyzés. Egy koppintás elég.	Dziś nie ma jeszcze wpisu. Wystarczy jedno dotknięcie.
 Ma tiszta nap van beírva. 🌱	Dzisiejszy dzień jest zapisany jako czysty. 🌱
-Ma eddig: {0} ital.	Dziś do tej pory: {0} raz(y).
-Ma eddig: {0} ital. Napi keret: {1}.	Dziś do tej pory: {0} raz(y). Dzienny limit: {1}.
+Ma eddig: {0} ital.	Dziś do tej pory: {0} {p0|raz|razy|razy}.
+Ma eddig: {0} ital. Napi keret: {1}.	Dziś do tej pory: {0} {p0|raz|razy|razy}. Dzienny limit: {1}.
 Beírva. Köszönöm, hogy őszinte vagy.	Zapisane. Dziękuję za szczerość.
 +1 beírva. Az őszinteség is XP-t ér.	+1 zapisane. Szczerość też daje XP.
 💚 Megcsúszás, nem visszaesés. {0} tiszta napod van mögötted, ez nem veszett el. A terved: {1}	💚 Potknięcie, nie nawrót. Masz za sobą {0} czystych dni i one nie przepadły. Twój plan: {1}
@@ -657,7 +657,7 @@ A leggyakoribb kiváltó ok a héten: {0}. A B-terved rá: {1}	Najczęstszy wyzw
 A leggyakoribb kiváltó ok a héten: {0}. Írj rá egy ha–akkor tervet a Sóvárgás fülön!	Najczęstszy wyzwalacz w tym tygodniu: {0}. Napisz na to plan „jeśli–to” na karcie Głód!
 Jövő heti tipp: folytasd a programot, a következő lecke: {0}.	Rada na przyszły tydzień: kontynuuj program, następna lekcja to: {0}.
 Jövő heti tipp: nézd át az eszköztáradat a Program fülön.	Rada na przyszły tydzień: przejrzyj swój zestaw narzędzi na karcie Program.
-A widgetről beírva: {0} bejegyzés ✓	Zapisane z widżetu: {0} wpis(ów) ✓
+A widgetről beírva: {0} bejegyzés ✓	Zapisane z widżetu: {0} {p0|wpis|wpisy|wpisów} ✓
 3 tiszta nap	3 czyste dni
 3 legyőzött hullám	3 pokonane fale
 3 program-lecke	3 lekcje programu
@@ -730,7 +730,7 @@ Gondos gazdi	Troskliwy opiekun
 Játékos	Gracz
 10 lejátszott játék	10 rozegranych gier
 Még nincs adat. Ha beírsz egy italt, jelöld meg, mi váltotta ki.	Brak danych. Zapisując raz, zaznacz, co go wywołało.
-Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Do tej pory pokonane fale: {0}, a {1} raz(y) się nie udało.
+Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Do tej pory pokonane fale: {0}, a {1} {p1|raz|razy|razy} się nie udało.
 Állítsd be az erősséget, és indítsd az órát.	Ustaw siłę i włącz minutnik.
 Nyelv	Język
 Mit mutatnak az adataid?	Co pokazują Twoje dane?
@@ -906,7 +906,7 @@ Tegnap	Wczoraj
 Nincs beírva	Brak wpisu
 Koppints a pótláshoz	Dotknij, aby uzupełnić
 Tiszta nap	Czysty dzień
-{0} ital	{0} raz(y)
+{0} ital	{0} {p0|raz|razy|razy}
 Szín	Kolor
 Mentve ✓	Zapisano ✓
 ✓ A változások maguktól mentődnek.	✓ Zmiany zapisują się automatycznie.
@@ -934,8 +934,8 @@ eddig:	do:
 Tisztább napok – Alkohol	Jaśniejsze dni – Alkohol
 Blub-blub! (ez örömöt jelent)	Bul-bul! (to znaczy radość)
 +1 ital	+1 porcja
-Ma eddig: {0} ital.	Dziś do tej pory: {0} porcja/porcje.
-Ma eddig: {0} ital. Napi keret: {1}.	Dziś do tej pory: {0} porcja/porcje. Dzienny limit: {1}.
+Ma eddig: {0} ital.	Dziś do tej pory: {0} {p0|porcja|porcje|porcji}.
+Ma eddig: {0} ital. Napi keret: {1}.	Dziś do tej pory: {0} {p0|porcja|porcje|porcji}. Dzienny limit: {1}.
 Még nincs adat. A +1 ital gombbal beírt italok idejét itt látod majd.	Brak danych. Pojawią się tu porcje zapisane przyciskiem +1.
 Minden ital erősíti a szokást. Egy kihagyott ital is számít, csak a másik irányba.	Każda porcja wzmacnia nawyk. Każda odpuszczona porcja też się liczy, tylko w drugą stronę.
 Az elmúlt 7 napban {0} ital, kb. €{1}. Az elmúlt 30 napban {2} ital, kb. €{3}.	Ostatnie 7 dni: {0} porcji, około {1} €. Ostatnie 30 dni: {2} porcji, około {3} €.
@@ -953,7 +953,7 @@ Kb. mennyibe kerül egy ital? (€)	Ile mniej więcej kosztuje jedna porcja? (�
 Egy ital = egy standard pohár: kb. 250 ml sör, 100 ml bor vagy 35 ml tömény.	Jedna porcja = jedna porcja standardowa: około 250 ml piwa, 100 ml wina lub 35 ml mocnego alkoholu.
 Átlagos szünet az italok között: {0}	Średni odstęp między porcjami: {0}
 pl. a megszokott ital helyett egy pohár víz és pár perc séta	np. zamiast zwykłego drinka szklanka wody i krótki spacer
-{0} ital	{0} porcja/porcje
+{0} ital	{0} {p0|porcja|porcje|porcji}
 📉 Heti keret: {0} ital	📉 Limit tygodniowy: {0} porcji
 🍷 Ital	🍷 Porcje
 Kevesebb ital, mint múlt héten. Ez a jó irány, csak így tovább!	Mniej porcji niż w zeszłym tygodniu. To dobry kierunek, tak trzymaj!

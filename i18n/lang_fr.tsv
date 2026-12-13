@@ -431,7 +431,7 @@ most	act.
 Még nincs adat. A +1 ital gombbal beírt alkalmak idejét itt látod majd.	Pas encore de données. Les fois que tu notes avec le bouton +1 apparaîtront ici.
 Ha a Sóvárgás fülön lemérsz egy hullámot, itt látod majd, mennyit csillapodik.	Mesure une vague dans l’onglet Envies et tu verras ici à quel point elle retombe.
 {0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	Tu as surmonté {1} vagues sur {0}. En moyenne, elles sont passées de {2} à {3}.
-{0} hullámot mértél eddig. Legközelebb próbáld végig a 10 percet!	Tu as mesuré {0} vagues jusqu’ici. La prochaine fois, essaie de tenir les 10 minutes complètes !
+{0} hullámot mértél eddig. Legközelebb próbáld végig a 10 percet!	Tu as mesuré {0} {p0|vague|vagues} jusqu’ici. La prochaine fois, essaie de tenir les 10 minutes complètes !
 Kezdetben	Au début
 A végén	À la fin
 Alkoholmentes napokon átlagosan {0}, ivós napokon {1} a hangulatod (1–5 skálán).	Ton humeur est en moyenne de {0} les jours sans et de {1} les jours où tu as consommé (échelle de 1 à 5).
@@ -447,7 +447,7 @@ Eddig kb. €{0} maradt a zsebedben. Adj meg egy célt, és figyeld, ahogy telik
 €{0} / €{1}. Megvan! Jutalmazd meg magad. 🎉	{0} € / {1} €. Tu as réussi ! Fais-toi plaisir. 🎉
 Spórolási cél elmentve 💶	Objectif d’épargne enregistré 💶
 Pötty új színt kapott! ✨	Pötty a une nouvelle couleur ! ✨
-{0} bontatlan doboz	{0} boîte(s) non ouverte(s)
+{0} bontatlan doboz	{0} {p0|boîte non ouverte|boîtes non ouvertes}
 A dobozban: {0} {1}! Pötty már viseli is.	Dans la boîte : {0} {1} ! Pötty le porte déjà.
 Minden kiegészítőd megvan! Pötty nagyon büszke rád. 🎉	Tu as réuni tous les accessoires ! Pötty est vraiment fier de toi. 🎉
 Doboz kibontva! 🎁	Boîte ouverte ! 🎁
@@ -657,7 +657,7 @@ A leggyakoribb kiváltó ok a héten: {0}. A B-terved rá: {1}	Déclencheur le p
 A leggyakoribb kiváltó ok a héten: {0}. Írj rá egy ha–akkor tervet a Sóvárgás fülön!	Déclencheur le plus fréquent cette semaine : {0}. Écris un plan « si… alors » pour ça dans l’onglet Envies !
 Jövő heti tipp: folytasd a programot, a következő lecke: {0}.	Conseil pour la semaine prochaine : continue le programme, la prochaine leçon est : {0}.
 Jövő heti tipp: nézd át az eszköztáradat a Program fülön.	Conseil pour la semaine prochaine : relis ta boîte à outils dans l’onglet Programme.
-A widgetről beírva: {0} bejegyzés ✓	Noté depuis le widget : {0} entrée(s) ✓
+A widgetről beírva: {0} bejegyzés ✓	Noté depuis le widget : {0} {p0|entrée|entrées} ✓
 3 tiszta nap	3 jours sans
 3 legyőzött hullám	3 vagues surmontées
 3 program-lecke	3 leçons du programme
@@ -730,7 +730,7 @@ Gondos gazdi	Maître attentionné
 Játékos	Joueur
 10 lejátszott játék	10 parties jouées
 Még nincs adat. Ha beírsz egy italt, jelöld meg, mi váltotta ki.	Pas encore de données. Quand tu notes une fois, coche ce qui l’a déclenchée.
-Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Jusqu’ici, tu as surmonté {0} vagues, et {1} fois ça n’a pas marché.
+Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Jusqu’ici, tu as surmonté {0} {p0|vague|vagues}, et {1} fois ça n’a pas marché.
 Állítsd be az erősséget, és indítsd az órát.	Règle l’intensité et lance le minuteur.
 Nyelv	Langue
 Mit mutatnak az adataid?	Que montrent tes données ?
@@ -934,8 +934,8 @@ eddig:	jusqu’au :
 Tisztább napok – Alkohol	Des jours plus clairs – Alcool
 Blub-blub! (ez örömöt jelent)	Bloub-bloub ! (ça veut dire joie)
 +1 ital	+1 verre
-Ma eddig: {0} ital.	Aujourd’hui jusqu’ici : {0} verre(s).
-Ma eddig: {0} ital. Napi keret: {1}.	Aujourd’hui jusqu’ici : {0} verre(s). Limite du jour : {1}.
+Ma eddig: {0} ital.	Aujourd’hui jusqu’ici : {0} {p0|verre|verres}.
+Ma eddig: {0} ital. Napi keret: {1}.	Aujourd’hui jusqu’ici : {0} {p0|verre|verres}. Limite du jour : {1}.
 Még nincs adat. A +1 ital gombbal beírt italok idejét itt látod majd.	Pas encore de données. Les verres que tu notes avec le bouton +1 apparaîtront ici.
 Minden ital erősíti a szokást. Egy kihagyott ital is számít, csak a másik irányba.	Chaque verre renforce l’habitude. Chaque verre évité compte aussi, mais dans l’autre sens.
 Az elmúlt 7 napban {0} ital, kb. €{1}. Az elmúlt 30 napban {2} ital, kb. €{3}.	7 derniers jours : {0} verres, environ {1} €. 30 derniers jours : {2} verres, environ {3} €.
@@ -953,7 +953,7 @@ Kb. mennyibe kerül egy ital? (€)	Combien coûte un verre, à peu près ? (€
 Egy ital = egy standard pohár: kb. 250 ml sör, 100 ml bor vagy 35 ml tömény.	Un verre = un verre standard : environ 250 ml de bière, 100 ml de vin ou 35 ml de spiritueux.
 Átlagos szünet az italok között: {0}	Intervalle moyen entre deux verres : {0}
 pl. a megszokott ital helyett egy pohár víz és pár perc séta	par ex. à la place du verre habituel, un verre d’eau et une courte marche
-{0} ital	{0} verre(s)
+{0} ital	{0} {p0|verre|verres}
 📉 Heti keret: {0} ital	📉 Limite hebdomadaire : {0} verres
 🍷 Ital	🍷 Verres
 Kevesebb ital, mint múlt héten. Ez a jó irány, csak így tovább!	Moins de verres que la semaine dernière. C’est la bonne direction, continue !

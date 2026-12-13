@@ -106,7 +106,7 @@ Tegnap	Yesterday	Gisteren
 Nincs beírva	Not logged	Niet ingevuld
 Koppints a pótláshoz	Tap to fill it in	Tik om in te vullen
 Tiszta nap	Clean day	Schone dag
-{0} ital	{0} time(s)	{0} keer
+{0} ital	{0} {p0|time|times}	{0} keer
 Szín	Colour	Kleur
 Mentve ✓	Saved ✓	Opgeslagen ✓
 ✓ A változások maguktól mentődnek.	✓ Changes are saved automatically.	✓ Wijzigingen worden automatisch opgeslagen.

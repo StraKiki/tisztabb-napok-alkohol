@@ -370,8 +370,8 @@ Szia! Így fognak kinézni az emlékeztetők.	¡Hola! Así se verán tus recorda
 Adatok és minták	Datos y patrones
 Ma még nincs bejegyzés. Egy koppintás elég.	Hoy aún no hay nada registrado. Basta con un toque.
 Ma tiszta nap van beírva. 🌱	Hoy está registrado como día limpio. 🌱
-Ma eddig: {0} ital.	Hoy, hasta ahora: {0} vez/veces.
-Ma eddig: {0} ital. Napi keret: {1}.	Hoy, hasta ahora: {0} vez/veces. Límite diario: {1}.
+Ma eddig: {0} ital.	Hoy, hasta ahora: {0} {p0|vez|veces}.
+Ma eddig: {0} ital. Napi keret: {1}.	Hoy, hasta ahora: {0} {p0|vez|veces}. Límite diario: {1}.
 Beírva. Köszönöm, hogy őszinte vagy.	Registrado. Gracias por tu sinceridad.
 +1 beírva. Az őszinteség is XP-t ér.	+1 registrado. La sinceridad también da XP.
 💚 Megcsúszás, nem visszaesés. {0} tiszta napod van mögötted, ez nem veszett el. A terved: {1}	💚 Un tropiezo, no una recaída. Llevas {0} días limpios a tus espaldas y no se han perdido. Tu plan: {1}
@@ -430,8 +430,8 @@ most	ahora
 −{0} h	−{0} s
 Még nincs adat. A +1 ital gombbal beírt alkalmak idejét itt látod majd.	Aún no hay datos. Las veces que registres con el botón +1 aparecerán aquí.
 Ha a Sóvárgás fülön lemérsz egy hullámot, itt látod majd, mennyit csillapodik.	Mide una ola en la pestaña Ganas y aquí verás cuánto se calma.
-{0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	Superaste {1} de {0} olas. De media bajaron de {2} a {3}.
-{0} hullámot mértél eddig. Legközelebb próbáld végig a 10 percet!	Hasta ahora has medido {0} olas. ¡La próxima vez intenta aguantar los 10 minutos completos!
+{0} hullámból {1}-at vészeltél át. Átlagosan {2}-es erősségről {3}-re csillapodott.	Superaste {1} de {0} {p0|ola|olas}. De media bajaron de {2} a {3}.
+{0} hullámot mértél eddig. Legközelebb próbáld végig a 10 percet!	Hasta ahora has medido {0} {p0|ola|olas}. ¡La próxima vez intenta aguantar los 10 minutos completos!
 Kezdetben	Al principio
 A végén	Al final
 Alkoholmentes napokon átlagosan {0}, ivós napokon {1} a hangulatod (1–5 skálán).	Tu ánimo medio es de {0} en los días limpios y de {1} en los días de consumo (escala 1–5).
@@ -447,7 +447,7 @@ Eddig kb. €{0} maradt a zsebedben. Adj meg egy célt, és figyeld, ahogy telik
 €{0} / €{1}. Megvan! Jutalmazd meg magad. 🎉	{0} € / {1} €. ¡Lo conseguiste! Date el gusto. 🎉
 Spórolási cél elmentve 💶	Objetivo de ahorro guardado 💶
 Pötty új színt kapott! ✨	¡Pötty tiene un color nuevo! ✨
-{0} bontatlan doboz	{0} caja(s) sin abrir
+{0} bontatlan doboz	{0} {p0|caja|cajas} sin abrir
 A dobozban: {0} {1}! Pötty már viseli is.	En la caja: ¡{0} {1}! Pötty ya lo lleva puesto.
 Minden kiegészítőd megvan! Pötty nagyon büszke rád. 🎉	¡Has reunido todos los accesorios! Pötty está muy orgulloso de ti. 🎉
 Doboz kibontva! 🎁	¡Caja abierta! 🎁
@@ -657,7 +657,7 @@ A leggyakoribb kiváltó ok a héten: {0}. A B-terved rá: {1}	Desencadenante m�
 A leggyakoribb kiváltó ok a héten: {0}. Írj rá egy ha–akkor tervet a Sóvárgás fülön!	Desencadenante más habitual esta semana: {0}. ¡Escribe un plan «si… entonces» para eso en la pestaña Ganas!
 Jövő heti tipp: folytasd a programot, a következő lecke: {0}.	Consejo para la semana que viene: sigue con el programa; la próxima lección es: {0}.
 Jövő heti tipp: nézd át az eszköztáradat a Program fülön.	Consejo para la semana que viene: repasa tu caja de herramientas en la pestaña Programa.
-A widgetről beírva: {0} bejegyzés ✓	Registrado desde el widget: {0} entrada(s) ✓
+A widgetről beírva: {0} bejegyzés ✓	Registrado desde el widget: {0} {p0|entrada|entradas} ✓
 3 tiszta nap	3 días limpios
 3 legyőzött hullám	3 olas superadas
 3 program-lecke	3 lecciones del programa
@@ -730,7 +730,7 @@ Gondos gazdi	Dueño atento
 Játékos	Jugador
 10 lejátszott játék	10 partidas jugadas
 Még nincs adat. Ha beírsz egy italt, jelöld meg, mi váltotta ki.	Aún no hay datos. Cuando registres una vez, marca qué la provocó.
-Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Hasta ahora has superado {0} olas, y {1} vez/veces no funcionó.
+Eddig {0} hullámot vészeltél át, {1} alkalommal nem sikerült.	Hasta ahora has superado {0} {p0|ola|olas}, y {1} {p1|vez|veces} no funcionó.
 Állítsd be az erősséget, és indítsd az órát.	Ajusta la fuerza e inicia el temporizador.
 Nyelv	Idioma
 Mit mutatnak az adataid?	¿Qué muestran tus datos?
@@ -906,7 +906,7 @@ Tegnap	Ayer
 Nincs beírva	Sin registrar
 Koppints a pótláshoz	Toca para rellenarlo
 Tiszta nap	Día limpio
-{0} ital	{0} vez/veces
+{0} ital	{0} {p0|vez|veces}
 Szín	Color
 Mentve ✓	Guardado ✓
 ✓ A változások maguktól mentődnek.	✓ Los cambios se guardan automáticamente.
@@ -934,8 +934,8 @@ eddig:	hasta:
 Tisztább napok – Alkohol	Días más claros – Alcohol
 Blub-blub! (ez örömöt jelent)	¡Glu-glu! (eso significa alegría)
 +1 ital	+1 bebida
-Ma eddig: {0} ital.	Hoy, hasta ahora: {0} bebida(s).
-Ma eddig: {0} ital. Napi keret: {1}.	Hoy, hasta ahora: {0} bebida(s). Límite diario: {1}.
+Ma eddig: {0} ital.	Hoy, hasta ahora: {0} {p0|bebida|bebidas}.
+Ma eddig: {0} ital. Napi keret: {1}.	Hoy, hasta ahora: {0} {p0|bebida|bebidas}. Límite diario: {1}.
 Még nincs adat. A +1 ital gombbal beírt italok idejét itt látod majd.	Aún no hay datos. Las bebidas que registres con el botón +1 aparecerán aquí.
 Minden ital erősíti a szokást. Egy kihagyott ital is számít, csak a másik irányba.	Cada bebida refuerza el hábito. Cada bebida que te saltas también cuenta, solo que en la otra dirección.
 Az elmúlt 7 napban {0} ital, kb. €{1}. Az elmúlt 30 napban {2} ital, kb. €{3}.	Últimos 7 días: {0} bebidas, unos {1} €. Últimos 30 días: {2} bebidas, unos {3} €.
@@ -953,7 +953,7 @@ Kb. mennyibe kerül egy ital? (€)	¿Cuánto cuesta más o menos una bebida? (�
 Egy ital = egy standard pohár: kb. 250 ml sör, 100 ml bor vagy 35 ml tömény.	Una bebida = una consumición estándar: unos 250 ml de cerveza, 100 ml de vino o 35 ml de destilado.
 Átlagos szünet az italok között: {0}	Intervalo medio entre bebidas: {0}
 pl. a megszokott ital helyett egy pohár víz és pár perc séta	p. ej., en lugar de la bebida de siempre, un vaso de agua y un paseo corto
-{0} ital	{0} bebida(s)
+{0} ital	{0} {p0|bebida|bebidas}
 📉 Heti keret: {0} ital	📉 Límite semanal: {0} bebidas
 🍷 Ital	🍷 Bebidas
 Kevesebb ital, mint múlt héten. Ez a jó irány, csak így tovább!	Menos bebidas que la semana pasada. Vas en la buena dirección, ¡sigue así!
